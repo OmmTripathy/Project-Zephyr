@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechZephyr - Digital Transformation Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preload" as="image" href="images/better approach.jpg">
+    <link rel="preload" as="image" href="images/unlock growth.jpg">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h3>TechZephyr</h3>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#hero" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#features" class="nav-link">Features</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#implemented-features" class="nav-link">Implementations</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#subscriptions" class="nav-link">Subscriptions</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contacts" class="nav-link">Contacts</a>
+                </li>
+            </ul>
+            <div class="theme-toggle">
+                <button id="themeToggle" class="theme-btn">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero-section">
+        <div class="parallax-bg-element" data-speed="-5"></div>
+        <div class="parallax-bg-element" data-speed="2"></div>
+        <div class="hero-content">
+            <h1 class="team-name">LOGIC LEGION</h1>
+            <p>Experience the future of digital transformation with our cutting-edge platform. Built for TechZephyr, we deliver unparalleled solutions that revolutionize how businesses operate, scale, and succeed in the modern digital landscape.</p>
+        </div>
+    </section>
+
+    <section id="logos" class="logo-section">
+        <h2>Trusted by Industry Leaders</h2>
+        <div class="logo-grid">
+            <img src="images/clients/microsoft logo.jpg" alt="Microsoft">
+            <img src="images/clients/google logo.png" alt="Google">
+            <img src="images/clients/amazon logo.png" alt="Amazon">
+            <img src="images/clients/ibm logo.png" alt="IBM">
+            <img src="images/clients/Oracle logo.png" alt="Oracle">
+            <img src="images/clients/Salesforce logo.png" alt="Salesforce">
+        </div>
+    </section>
+
+    <section id="split-scroll" class="split-scroll-section">
+        <div class="split-container">
+            <div class="split-left">
+                <div class="text-block" data-image="Assets/graph.png">
+                    <h3>The Old Way is Broken</h3>
+                    <p>Traditional business processes are riddled with inefficiencies, manual errors, and outdated systems that hold back growth. Companies waste countless hours on repetitive tasks, struggle with data silos, and face compliance nightmares that drain resources and limit innovation potential.</p>
+                </div>
+                <div class="text-block" data-image="images/better approach.jpg">
+                    <h3>A Better Approach</h3>
+                    <p>Our intelligent automation platform transforms how you work by eliminating manual processes, integrating disparate systems, and providing real-time insights. With advanced AI-driven workflows, seamless API integrations, and comprehensive compliance tools, we help you focus on what matters most: growing your business.</p>
+                </div>
+                <div class="text-block" data-image="images/unlock growth.jpg">
+                    <h3>Unlock Growth</h3>
+                    <p>Transform your business with data-driven insights, predictive analytics, and intelligent automation. Our platform enables you to optimize customer experiences, streamline operations, and scale efficiently. From advanced A/B testing to comprehensive performance metrics, we provide the tools you need to achieve sustainable growth and competitive advantage.</p>
+                </div>
+            </div>
+            <div class="split-right">
+                <div class="sticky-visual">
+                    <img src="Assets/graph.png" alt="Visual representation">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="features" class="tabs-section">
+        <h2>Core Platform Features</h2>
+        <div class="tabs-container">
+            <div class="tab-buttons">
+                <button class="tab-button active" data-tab="1">Billing</button>
+                <button class="tab-button" data-tab="2">Charging</button>
+                <button class="tab-button" data-tab="3">Catalog</button>
+            </div>
+            <div class="tab-content active" data-tab="1">
+                <h3>Automated Billing</h3>
+                <p>Revolutionize your billing operations with our intelligent automation system. Handle complex billing cycles, multiple pricing tiers, and subscription management effortlessly. Our platform supports usage-based billing, tiered pricing models, and automated invoice generation with real-time payment processing and comprehensive financial reporting.</p>
+            </div>
+            <div class="tab-content" data-tab="2">
+                <h3>Real-time Charging</h3>
+                <p>Experience lightning-fast transaction processing with our advanced charging infrastructure. Built with enterprise-grade security and 99.9% uptime guarantee, our system processes payments instantly across multiple currencies and payment methods. Features include fraud detection, chargeback management, and detailed transaction analytics.</p>
+            </div>
+            <div class="tab-content" data-tab="3">
+                <h3>Dynamic Product Catalog</h3>
+                <p>Streamline your product and service management with our comprehensive catalog system. Create, update, and organize your offerings with advanced categorization, inventory tracking, and automated pricing rules. Includes bulk import/export capabilities, SEO optimization tools, and integration with major e-commerce platforms.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <h2>Services</h2>
+        <p class="section-subtitle">Key capabilities delivered with performance and polish.</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🎨</div>
+                <h3>Design Systems</h3>
+                <p>Token-driven theming and accessible primitives.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">⚡</div>
+                <h3>Interactions</h3>
+                <p>Micro-interactions: ripple, parallax, reveal.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🚀</div>
+                <h3>Performance</h3>
+                <p>Lazy media, code-splitting, and caching strategies.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📊</div>
+                <h3>Analytics</h3>
+                <p>Dashboards and KPIs with smooth transitions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Implemented Features Section -->
+    <section id="implemented-features" class="implemented-features-section">
+        <h2>Implemented Features</h2>
+        <p class="section-subtitle">Explore the cutting-edge features we've built into this platform.</p>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🧭</div>
+                <h3>Smart Navigation</h3>
+                <p>Responsive navigation with smooth scrolling and mobile hamburger menu.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎬</div>
+                <h3>Video Gallery</h3>
+                <p>Interactive video showcase with responsive grid layout and custom controls.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📝</div>
+                <h3>Contact Forms</h3>
+                <p>Dynamic contact forms with local storage and real-time validation.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🌓</div>
+                <h3>Theme Toggle</h3>
+                <p>Dark and light mode switching with persistent user preferences.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Analytics Dashboard</h3>
+                <p>Real-time statistics with animated counters and progress bars.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎨</div>
+                <h3>Parallax Effects</h3>
+                <p>Immersive parallax scrolling with cursor-based interactions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Showcase Section -->
+    <section id="parallax-showcase" class="parallax-showcase-section">
+        <h2>Parallax Showcase</h2>
+        <div class="showcase-container">
+            <div class="slideshow-wrapper">
+                <div class="slideshow">
+                    <div class="slide active">
+                        <img src="Assets/graph.png" alt="Performance Analytics">
+                        <div class="slide-content">
+                            <h3>Performance Analytics</h3>
+                            <p>Real-time data visualization and insights</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="Assets/stats.png" alt="Statistics Overview">
+                        <div class="slide-content">
+                            <h3>Statistics Overview</h3>
+                            <p>Comprehensive metrics and reporting</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="Assets/cards.png" alt="Product Showcase">
+                        <div class="slide-content">
+                            <h3>Product Showcase</h3>
+                            <p>Interactive product demonstrations</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slideshow-controls">
+                    <button class="prev-btn">❮</button>
+                    <button class="next-btn">❯</button>
+                </div>
+                <div class="slideshow-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reactions Section -->
+    <section id="customer-reactions" class="customer-reactions-section">
+        <h2>Customer Reactions</h2>
+        <p class="section-subtitle">See what our clients are saying about their experience.</p>
+        <div class="reactions-grid">
+            <div class="reaction-card">
+                <div class="reaction-header">
+                    <div class="reaction-avatar">👨‍💼</div>
+                    <div class="reaction-info">
+                        <h4>Sarah Johnson</h4>
+                        <p>CEO, TechFlow</p>
+                    </div>
+                </div>
+                <div class="reaction-content">
+                    <p>"The platform exceeded our expectations. The automation features saved us 40 hours per week!"</p>
+                    <div class="reaction-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            <div class="reaction-card">
+                <div class="reaction-header">
+                    <div class="reaction-avatar">👩‍💻</div>
+                    <div class="reaction-info">
+                        <h4>Michael Chen</h4>
+                        <p>CTO, InnovateCorp</p>
+                    </div>
+                </div>
+                <div class="reaction-content">
+                    <p>"Implementation was seamless. The support team is outstanding and the results speak for themselves."</p>
+                    <div class="reaction-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            <div class="reaction-card">
+                <div class="reaction-header">
+                    <div class="reaction-avatar">👨‍🎨</div>
+                    <div class="reaction-info">
+                        <h4>Emily Rodriguez</h4>
+                        <p>Design Director, CreativeStudio</p>
+                    </div>
+                </div>
+                <div class="reaction-content">
+                    <p>"The design system is incredibly intuitive. Our team productivity increased by 60%!"</p>
+                    <div class="reaction-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscriptions Section -->
+    <section id="subscriptions" class="subscriptions-section">
+        <h2>Choose Your Plan</h2>
+        <p class="section-subtitle">Select the perfect plan for your business needs and scale as you grow.</p>
+        <div class="subscriptions-grid">
+            <div class="subscription-card beginner">
+                <div class="plan-header">
+                    <h3>Beginner</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">29</span>
+                        <span class="period">/month</span>
+                    </div>
+                </div>
+                <div class="plan-features">
+                    <ul>
+                        <li>✅ Up to 5 projects</li>
+                        <li>✅ Basic automation tools</li>
+                        <li>✅ Email support</li>
+                        <li>✅ Standard templates</li>
+                        <li>✅ 10GB storage</li>
+                        <li>✅ Basic analytics</li>
+                    </ul>
+                </div>
+                <button class="plan-btn beginner-btn">Get Started</button>
+            </div>
+            
+            <div class="subscription-card pro featured">
+                <div class="popular-badge">Most Popular</div>
+                <div class="plan-header">
+                    <h3>Pro</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">79</span>
+                        <span class="period">/month</span>
+                    </div>
+                </div>
+                <div class="plan-features">
+                    <ul>
+                        <li>✅ Up to 25 projects</li>
+                        <li>✅ Advanced automation</li>
+                        <li>✅ Priority support</li>
+                        <li>✅ Custom templates</li>
+                        <li>✅ 100GB storage</li>
+                        <li>✅ Advanced analytics</li>
+                        <li>✅ API access</li>
+                        <li>✅ Team collaboration</li>
+                    </ul>
+                </div>
+                <button class="plan-btn pro-btn">Get Started</button>
+            </div>
+            
+            <div class="subscription-card advanced">
+                <div class="plan-header">
+                    <h3>Advanced</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">149</span>
+                        <span class="period">/month</span>
+                    </div>
+                </div>
+                <div class="plan-features">
+                    <ul>
+                        <li>✅ Unlimited projects</li>
+                        <li>✅ Enterprise automation</li>
+                        <li>✅ 24/7 phone support</li>
+                        <li>✅ Custom development</li>
+                        <li>✅ 1TB storage</li>
+                        <li>✅ Enterprise analytics</li>
+                        <li>✅ Full API access</li>
+                        <li>✅ White-label options</li>
+                        <li>✅ Dedicated account manager</li>
+                    </ul>
+                </div>
+                <button class="plan-btn advanced-btn">Get Started</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="product-section">
+        <h2>Our Solutions</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="Assets/cards.png" alt="Enterprise Automation Suite">
+                <div class="product-info">
+                    <h3>Enterprise Automation Suite</h3>
+                    <p>Complete business process automation with AI-powered workflows, advanced analytics, and seamless integrations. Perfect for large organizations looking to streamline operations and boost productivity.</p>
+                    <button>Add to Bag +</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="Assets/cards.png" alt="Smart Analytics Platform">
+                <div class="product-info">
+                    <h3>Smart Analytics Platform</h3>
+                    <p>Transform your data into actionable insights with our advanced analytics platform. Features real-time dashboards, predictive modeling, and comprehensive reporting tools designed for data-driven decision making.</p>
+                    <button>Add to Bag +</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="stats-section">
+        <h2>Proven Performance Metrics</h2>
+        <div class="stats-background">
+            <img src="Assets/graph.png" alt="Performance Graph" class="stats-graph">
+            <img src="Assets/stats.png" alt="Statistics Overview" class="stats-overview">
+        </div>
+        <div class="stats-grid">
+            <div class="stat-item">
+                <h3>Energy Intensity</h3>
+                <p class="stat-number" data-target="85">0</p>
+                <p class="stat-description">85% reduction in energy consumption through intelligent automation and optimized workflows</p>
+                <div class="bar-graph"><div class="bar" data-width="85"></div></div>
+            </div>
+            <div class="stat-item">
+                <h3>Carbon Footprint</h3>
+                <p class="stat-number" data-target="62">0</p>
+                <p class="stat-description">62% decrease in carbon emissions achieved through digital transformation and cloud optimization</p>
+                <div class="bar-graph"><div class="bar" data-width="62"></div></div>
+            </div>
+            <div class="stat-item">
+                <h3>Customer Satisfaction</h3>
+                <p class="stat-number" data-target="97">0</p>
+                <p class="stat-description">97% customer satisfaction rate with improved response times and automated support systems</p>
+                <div class="bar-graph"><div class="bar" data-width="97"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonial-section">
+        <h2>Client Success Stories</h2>
+        <div class="scroller">
+            <div class="scroller-inner">
+                <div class="testimonial-card">"This platform revolutionized our entire business process. We've seen a 300% increase in efficiency and our team productivity has never been higher. The automation features are game-changing!" - Sarah Chen, CEO at TechFlow</div>
+                <div class="testimonial-card">"The analytics dashboard provides insights we never knew we needed. Our decision-making process is now data-driven and we've reduced operational costs by 40%. Absolutely incredible!" - Marcus Rodriguez, Operations Director</div>
+                <div class="testimonial-card">"Implementation was seamless and the support team is outstanding. We went from manual processes to full automation in just two weeks. This is the future of business operations." - Jennifer Park, CTO at InnovateCorp</div>
+                <div class="testimonial-card">"The ROI has been phenomenal. We've saved over $2M annually while improving customer satisfaction scores. This platform is a must-have for any growing business." - David Thompson, CFO at GrowthTech</div>
+                <div class="testimonial-card">"The integration capabilities are unmatched. We connected 15 different systems in days, not months. Our workflow is now completely streamlined and error-free." - Lisa Wang, IT Director</div>
+                <div class="testimonial-card">"Customer support response times improved by 60% thanks to the intelligent automation. Our clients are happier and our team can focus on strategic initiatives." - Robert Kim, Customer Success Manager</div>
+                <div class="testimonial-card">"This platform revolutionized our entire business process. We've seen a 300% increase in efficiency and our team productivity has never been higher. The automation features are game-changing!" - Sarah Chen, CEO at TechFlow</div>
+                <div class="testimonial-card">"The analytics dashboard provides insights we never knew we needed. Our decision-making process is now data-driven and we've reduced operational costs by 40%. Absolutely incredible!" - Marcus Rodriguez, Operations Director</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <h2>Video Gallery</h2>
+        <div class="gallery-grid">
+            <div class="video-item">
+                <h3>Homepage Demo</h3>
+                <video controls class="gallery-video">
+                    <source src="Assets/homepage.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div class="video-item">
+                <h3>Features & Services</h3>
+                <video controls class="gallery-video">
+                    <source src="Assets/features-services.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div class="video-item">
+                <h3>Parallax Animation</h3>
+                <video controls class="gallery-video">
+                    <source src="Assets/parallax animation.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div class="video-item">
+                <h3>Showcase Work</h3>
+                <video controls class="gallery-video">
+                    <source src="Assets/showcase work.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div class="video-item">
+                <h3>Customer Section</h3>
+                <video controls class="gallery-video">
+                    <source src="Assets/customer-section.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div class="video-item">
+                <h3>Testimonials</h3>
+                <video controls class="gallery-video">
+                    <source src="Assets/testimonials.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacts" class="contact-section">
+        <h2>Contact Us</h2>
+        <div class="contact-container">
+            <div class="contact-form">
+                <h3>Send a Message</h3>
+                <form id="projectForm">
+                    <div class="form-group">
+                        <label for="contactName">Name:</label>
+                        <input type="text" id="contactName" name="contactName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">Email:</label>
+                        <input type="email" id="contactEmail" name="contactEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Message:</label>
+                        <textarea id="contactMessage" name="contactMessage" rows="4" placeholder="Write your message..." required></textarea>
+                    </div>
+                    <button type="submit" class="save-btn">Send Message</button>
+                </form>
+            </div>
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                <p>Ready to transform your business with our digital solutions?</p>
+                <div class="contact-details">
+                    <p><strong>Email:</strong> ommtripathy07@gmail.com</p>
+                    <p><strong>Phone:</strong> +91 xxxxx xx245</p>
+                    <p><strong>Address:</strong> Jagamara, BBSR, Odisha, India</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>TechZephyr</h3>
+                <p>Transforming businesses through innovative digital solutions.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contacts">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#" id="githubLink">GitHub Repository</a></li>
+                    <li><a href="#">Documentation</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 TechZephyr. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
